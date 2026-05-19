@@ -1,0 +1,262 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Portfolio</title>
+    <style>
+        /* Base Reset & Variables */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        :root {
+            --primary-color: #2a2d34;
+            --accent-color: #007acc;
+            --bg-light: #f4f7f6;
+            --text-dark: #333333;
+            --text-muted: #666666;
+        }
+
+        body {
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        /* Navigation Bar */
+        header {
+            background-color: #ffffff;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+
+        .nav-container {
+            max-width: 1100px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .logo {
+            font-size: 1.4rem;
+            font-weight: bold;
+            color: var(--primary-color);
+            text-decoration: none;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 20px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: var(--text-muted);
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        nav ul li a:hover {
+            color: var(--accent-color);
+        }
+
+        /* Main Container Layout */
+        .main-content {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        /* Hero / About Section */
+        .hero-section {
+            background-color: #ffffff;
+            padding: 50px 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .hero-section h1 {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+        }
+
+        .hero-section p {
+            font-size: 1.1rem;
+            color: var(--text-muted);
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        /* Core Info Grid (Skills & Experience) */
+        .grid-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+
+        @media (max-width: 768px) {
+            .grid-container {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .card {
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+        }
+
+        .card h2 {
+            font-size: 1.6rem;
+            color: var(--primary-color);
+            margin-bottom: 20px;
+            border-bottom: 3px solid var(--accent-color);
+            padding-bottom: 5px;
+            display: inline-block;
+        }
+
+        /* Skills Lists styling */
+        .skills-list {
+            list-style: none;
+        }
+
+        .skills-list li {
+            margin-bottom: 12px;
+            background-color: var(--bg-light);
+            padding: 10px 15px;
+            border-radius: 4px;
+            font-weight: 500;
+        }
+
+        /* Experience timeline styling */
+        .job-entry {
+            margin-bottom: 20px;
+        }
+
+        .job-title {
+            font-weight: bold;
+            color: var(--primary-color);
+        }
+
+        .job-date {
+            font-size: 0.9rem;
+            color: var(--accent-color);
+            margin-bottom: 5px;
+        }
+
+        /* Interests / Hobbies Section */
+        .interests-section {
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+        }
+
+        .interests-section h2 {
+            font-size: 1.6rem;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Sticky Navigation Bar -->
+    <header>
+        <div class="nav-container">
+            <a href="#" class="logo">MyPortfolio.</a>
+            <nav>
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#interests">Interests</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Website Content Wrapper -->
+    <main class="main-content">
+
+        <!-- Hero / About Me Section -->
+        <section id="about" class="hero-section">
+            <h1>Hi, I'm Rita Wandia</h1>
+            <p>Welcome to my personal website! I am an aspiring web developer currently learning the foundations of front-end development. I love building clean layouts, learning new tools, and solving structural problems using HTML and CSS.</p>
+        </section>
+
+        <!-- Two Column Grid for Skills and Experience -->
+        <div class="grid-container">
+            
+            <!-- Skills Section -->
+            <section id="skills" class="card">
+                <h2>My Skills</h2>
+                <ul class="skills-list">
+                    <li>HTML5 (Semantic Layouts & Structures)</li>
+                    <li>CSS3 (Flexbox, CSS Grid & Media Queries)</li>
+                    <li>Responsive Web Design</li>
+                    <li>Git & GitHub Version Control</li>
+                </ul>
+            </section>
+
+            <!-- Experience Section -->
+            <section id="experience" class="card">
+                <h2>Experience & Education</h2>
+                
+                <div class="job-entry">
+                    <div class="job-title">Web Development Student</div>
+                    <div class="job-date">2026 - Present</div>
+                    <p>Enrolled in an intensive web development bootcamp learning foundational front-end design principles.</p>
+                </div>
+
+                <div class="job-entry">
+                    <div class="job-title">Self-Driven Coding Practice</div>
+                    <div class="job-date">2025 - 2026</div>
+                    <p>Built individual micro-projects, mock landing pages, and customized components to sharpen styling layouts.</p>
+                </div>
+            </section>
+
+        </div>
+
+        <!-- Interests / Hobbies Section -->
+        <section id="interests" class="interests-section">
+            <h2>Interests & Passions</h2>
+            <p>Outside of working   through development assignments, I enjoy exploring tech blogs, photography, and open-source software structures. I believe a creative outlook outside of code helps build better user experiences within the web framework.</p>
+        </section>
+
+    </main>
+
+    <!-- Footer Area -->
+    <footer>
+        <p>&copy; 2026 Rita Wandia. Built completely with pure HTML & CSS.</p>
+    </footer>
+
+</body>
+</html>
+
